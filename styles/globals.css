@@ -1,0 +1,41 @@
+
+@import 'antd/dist/reset.css';
+
+:root { --content-max: 1200px; }
+
+html, body { height: 100%; }
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: #f7f9fc;
+}
+
+.container {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 24px;
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(180px, 1fr));
+  gap: 16px;
+  margin: 16px 0 24px;
+}
+.badge {
+  font-variant-numeric: tabular-nums;
+}
+.footer {
+  text-align: center;
+  color: #888;
+  padding: 24px 0 40px;
+}
+@media (max-width: 768px) {
+  .kpis { grid-template-columns: repeat(2, 1fr); }
+}
